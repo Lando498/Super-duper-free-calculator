@@ -36,7 +36,7 @@
   #calc {
     display: block;
     text-align: center;
-    height: 28rem;
+    height: 31rem;
     width: 17.5rem;
     background-color: gray;
     border-radius: 15px;
@@ -134,11 +134,8 @@
         <button id="clear" class="clearbut">Clear</button>
         <button id="0" class="opbut">0</button>
         <button id="exe" class="opbut">=</button>
-<<<<<<< HEAD
         <button id="decimal" class="opbut">.</button>
 
-=======
->>>>>>> 43d205e42b18e804976242426be6c3a6bad3202d
       </div>
     </div>
 
@@ -246,6 +243,7 @@
   function clear() {
     document.getElementById("num2input").value = ""
     document.getElementById("num1input").value = ""
+    document.getElementById("totaldis").innerText = "0"
     whichone = 0
   }
 
@@ -296,5 +294,8 @@
   );
   document.getElementById("clear").addEventListener("click", () =>
     clear()
+  );
+    document.getElementById("decimal").addEventListener("click", () =>
+    addnumber(".")
   );
 </script>
