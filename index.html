@@ -198,8 +198,10 @@
 
 
   function execute() {
-    if (operation != "" && number1 != "" && number2 != "" && equations <= 20) {
-    number1 = Number(document.getElementById("num1input").value)
+  let raw1 = document.getElementById("num1input").value;
+  let raw2 = document.getElementById("num2input").value;
+
+  if (operation != null && raw1 !== "" && raw2 !== "" && equations <= 20) {    number1 = Number(document.getElementById("num1input").value)
     number2 = Number(document.getElementById("num2input").value)
       equations += 1
       console.log(equations)
